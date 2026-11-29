@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0482-license-key-formatting](https://github.com/Shruthi62/leetcode-problems/tree/main/0482-license-key-formatting/) | Easy |
 | [0500-keyboard-row](https://github.com/Shruthi62/leetcode-problems/tree/main/0500-keyboard-row/) | Easy |
 | [0504-base-7](https://github.com/Shruthi62/leetcode-problems/tree/main/0504-base-7/) | Easy |
+| [0521-longest-uncommon-subsequence-i](https://github.com/Shruthi62/leetcode-problems/tree/main/0521-longest-uncommon-subsequence-i/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Shruthi62/leetcode-problems/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/Shruthi62/leetcode-problems/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Shruthi62/leetcode-problems/tree/main/0771-jewels-and-stones/) | Easy |
