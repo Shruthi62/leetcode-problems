@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0976-largest-perimeter-triangle](https://github.com/Shruthi62/leetcode-problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0997-find-the-town-judge](https://github.com/Shruthi62/leetcode-problems/tree/main/0997-find-the-town-judge/) | Easy |
 | [1002-find-common-characters](https://github.com/Shruthi62/leetcode-problems/tree/main/1002-find-common-characters/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/Shruthi62/leetcode-problems/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Shruthi62/leetcode-problems/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/Shruthi62/leetcode-problems/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shruthi62/leetcode-problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -95,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0832-flipping-an-image](https://github.com/Shruthi62/leetcode-problems/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/Shruthi62/leetcode-problems/tree/main/0867-transpose-matrix/) | Easy |
 | [0892-surface-area-of-3d-shapes](https://github.com/Shruthi62/leetcode-problems/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/Shruthi62/leetcode-problems/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/Shruthi62/leetcode-problems/tree/main/1536-minimum-swaps-to-arrange-a-binary-grid/) | Medium |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Shruthi62/leetcode-problems/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/Shruthi62/leetcode-problems/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
@@ -277,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0788-rotated-digits](https://github.com/Shruthi62/leetcode-problems/tree/main/0788-rotated-digits/) | Medium |
 | [0892-surface-area-of-3d-shapes](https://github.com/Shruthi62/leetcode-problems/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/Shruthi62/leetcode-problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/Shruthi62/leetcode-problems/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1622-fancy-sequence](https://github.com/Shruthi62/leetcode-problems/tree/main/1622-fancy-sequence/) | Hard |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Shruthi62/leetcode-problems/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Shruthi62/leetcode-problems/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
@@ -312,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Shruthi62/leetcode-problems/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Shruthi62/leetcode-problems/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/Shruthi62/leetcode-problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/Shruthi62/leetcode-problems/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/Shruthi62/leetcode-problems/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shruthi62/leetcode-problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/Shruthi62/leetcode-problems/tree/main/1727-largest-submatrix-with-rearrangements/) | Medium |
@@ -397,6 +401,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0892-surface-area-of-3d-shapes](https://github.com/Shruthi62/leetcode-problems/tree/main/0892-surface-area-of-3d-shapes/) | Easy |
+| [1030-matrix-cells-in-distance-order](https://github.com/Shruthi62/leetcode-problems/tree/main/1030-matrix-cells-in-distance-order/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
